@@ -22,3 +22,13 @@ Contenido:
 - [3. Escribir en Markdown](03-markdown.md)
 - [4. Personalización visual](04-estilos.md)
 
+
+## Prácticas de Pensamiento de Ingeniería
+
+- [Portafolio web]({{ '/portafolio-web/' | relative_url }})
+- [Tarea 1 · Arduino]({{ '/Tarea_1/' | relative_url }})
+- [Iñaki en vuelo]({{ '/videojuego-inaki/' | relative_url }})
+- [Cubo de MDF · Corte láser]({{ '/corte-laser/' | relative_url }})
+- [Brazo robot]({{ '/brazo-robot/' | relative_url }})
+- [Impresión 3D]({{ '/impresion-3d/' | relative_url }})
+- [Proyecto final · CNC]({{ '/proyecto-final-cnc/' | relative_url }})
